@@ -30,10 +30,10 @@ https://github.com/mikrofunakjs/Mikrofun-Hub/releases/latest
 ## Screenshot
 
 ### Halaman Utama
-![Home](Home.jpg)
+![Home](Home.png)
 
 ### Mikhmon
-![Mikhmon](Mikhmon.jpg)
+![Mikhmon](Mikhmon.png)
 
 ### PHPNuxBill
 ![PHPNuxBill](Phpnuxbill.jpg)
