@@ -32,12 +32,6 @@ https://github.com/mikrofunakjs/Mikrofun-Hub/releases/latest
 ### Halaman Utama
 ![Home](Home.png)
 
-### Mikhmon
-![Mikhmon](Mikhmon.png)
-
-### PHPNuxBill
-![PHPNuxBill](Phpnuxbill.jpg)
-
 ## Roadmap
 
 Fitur yang akan datang:
