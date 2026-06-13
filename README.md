@@ -18,7 +18,7 @@ MIKROFUN HUB dibuat untuk memudahkan teknisi jaringan, RT/RW Net, hotspot, dan I
 
 Download versi terbaru melalui halaman Releases:
 
-https://github.com/akjsteknik/MIKROFUN-HUB/releases/latest
+https://github.com/mikrofunakjs/Mikrofun-Hub/releases/latest
 
 ## Instalasi
 
